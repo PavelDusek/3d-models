@@ -1,7 +1,7 @@
-side       = 23;
+side       = 19;
 width      = 18;
 rod_length = 25.2;
-rod_diam   = 5.6;
+rod_diam   = 5.5;
 corner     = 3.5;
 $fn        = 60;
 
